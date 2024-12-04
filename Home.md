@@ -2,6 +2,31 @@
     <img src="https://github.com/user-attachments/assets/7f94fefb-e0c0-40ff-81eb-d8ed10552ae8" alt="Elysium" /></a>
 </p>
 
+
+## About
 Elysium is a Library Mod for Forge 1.20.1+ with various utilities, built-in features and new data driven systems to allow mod developers or modpack devs to have an easier time adding things or to modify existing Blocks, Items, Enchantments, Entities and more with just jsons!
 
 this wiki will help you with various things like setting up Elysium as a dependency and utilizing it's various APIs and data-driven features! 
+
+## Installation Guide
+> _Under-construction, come back later!_
+
+## Java APIs
+Various utils and helpers that you can call in your java classes to have an easier time modding
+* NonEntityHierarchicalModel
+* ResourceLocationRegistryHelper
+
+## Data-Driven Stuff
+Elysium is packed with several datapack-driven tools to help easily modify vanilla or modded features
+
+### Blocks
+* Use-Behaviors
+* Properties-Transformer
+* Sound-Transformer
+
+### Items
+* Properties-Transformer
+
+### Entities
+* Attribute-Transformer
+* Sound-Transformer
