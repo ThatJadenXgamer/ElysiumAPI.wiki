@@ -43,7 +43,7 @@ here's an example use-behavior which makes it so flowers can be duplicated with 
 | Variable | Description | Takes In | Required |
 | --- | --- | --- | --- |
 | type | defines what should happen when the use-behavior is triggered | `place` `place_itself` `drop` `drop_itself` `feature` | **required**
-| place | contains information for what gets placed or dropped depending on what `type` is set to, it doesn't get used if you're using any of the "itself" types | Block-id, Item-id or Configured Feature Location | _optional_
+| place | contains information for what gets placed or dropped depending on what `type` is set to, this variable doesn't get used if type is set to any of the "itself" ones | Block-id, Item-id or Configured Feature Location | _optional*_
 | after_use_item | defines what happens to the item in hand once the use-behavior is done, none is default | `none` `damage` `consume` | _optional_
 | pos | the position where behaviors get triggered | `noop` `above` `below` `north` `east` `south` `west` `random_horizontal` | _optional_ |
 | pos_offset | offsets the position by a defined number of blocks in the direction specified in `pos` | Integer | _optional_ |
