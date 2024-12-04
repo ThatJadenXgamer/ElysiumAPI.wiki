@@ -20,7 +20,7 @@ Various utils and helpers that you can call in your java classes to have an easi
 Elysium is packed with several datapack-driven tools to help easily modify vanilla or modded features
 
 ### Blocks
-* Use-Behaviors
+* [Use-Behaviors](https://github.com/ThatJadenXgamer/Elysium/wiki/Use‐Behaviors)
 * Properties-Transformer
 * Sound-Transformer
 
