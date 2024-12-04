@@ -70,10 +70,12 @@ here's an example use-behavior which makes it so flowers can be duplicated with 
 > [!IMPORTANT]
 > everything you see down here is subject to change!
 
-`"blockstate_conditions"` - to allow people to detect certain blockstates and fire use-behaviors
+`"blockstate_conditions"` - allows people to detect certain blockstates and fire use-behaviors
 
 `"place_properties"` - defines blockstates for the placed block
 
 `"player_conditions"` - check for various player-conditions like `is_sprinting` or `is_sneaking` to fire use-behaviors
 
 `"component_condition"` - check for the `item_condition`'s components to fire use-behaviors
+
+`"type": "falling_block"` - lets you add a falling block upon interaction and give it a custom trajectory
