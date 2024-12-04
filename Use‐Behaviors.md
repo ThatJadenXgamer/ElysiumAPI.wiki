@@ -75,3 +75,5 @@ here's an example use-behavior which makes it so flowers can be duplicated with 
 `"place_properties"` - defines blockstates for the placed block
 
 `"player_conditions"` - check for various player-conditions like `is_sprinting` or `is_sneaking` to fire use-behaviors
+
+`"component_condition"` - check for the `item_condition`'s components to fire use-behaviors
