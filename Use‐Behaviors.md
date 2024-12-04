@@ -1,7 +1,10 @@
 Use-Behaviors are data-driven registries which fire when a block has been right-clicked
 it allows you to easily add new interaction functionality to any block and have it do custom behaviors afterwards
 
-use-behaviors are stored inside `data/<namespace>/elysium/block/use-behaviors` as jsons
+> [!NOTE]
+> doing /reload does not work as it's a datapack-registry and requires relogging into a world
+
+use-behaviors are stored inside `data/<namespace>/elysium/block/use-behaviors` as jsons and get loaded when the world starts
 
 here's an example use-behavior which makes it so flowers can be duplicated with bone-meal similar to bedrock edition
 ```json
