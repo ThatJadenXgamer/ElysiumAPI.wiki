@@ -40,16 +40,24 @@ here's an example use-behavior which makes it so flowers can be duplicated with 
 | chance_to_fail | odds for this use-behavior to fail, higher values fail more often | Integer | _optional_
 
 ### behaviors
+> [!WARNING]
+> types `drop` `drop_itself` and `insert_stack` are currently bugged and don't work 
+
 | Variable | Description | Takes In | Required |
 | --- | --- | --- | --- |
-| type | defines what should happen when the use-behavior is triggered | `place` `place_itself` `drop` `drop_itself` `feature` | **required**
-| place | contains information for what gets placed or dropped depending on what `type` is set to, this variable doesn't get used if type is set to any of the "itself" ones | Block-id, Item-id or Configured Feature Location | _optional*_
+| type | defines what should happen when the use-behavior is triggered, the `itself` types place or drop themselves and don't require additional variables | `place` `place_itself` `drop` `drop_itself` `feature` | **required**
+| blockstate | defines what blockstate should be placed if type is set to `place` | `Name` parameter as well as an optional `Properties` to define the blockstates for it | _optional*_
+| item | defines what item gets dropped or inserted if type is set to `drop` or `insert_stack` | `Item-ids` | _optional*_
+| feature | defines what configured feature gets placed if type is set to `feature` | Configured Feature Location | _optional*_
 | after_use_item | defines what happens to the item in hand once the use-behavior is done, none is default | `none` `damage` `consume` | _optional_
 | pos | the position where behaviors get triggered | `noop` `above` `below` `north` `east` `south` `west` `random_horizontal` | _optional_ |
 | pos_offset | offsets the position by a defined number of blocks in the direction specified in `pos` | Integer | _optional_ |
 | can_replace_solids | normally the use-behavior would fail if the block in `pos` is not replaceable but this overrides that | Boolean | _optional_ |
 
 ### particles (optional)
+> [!WARNING]
+> particles are currently bugged and do not render on client
+
 | Variable | Description | Takes In | Required |
 | --- | --- | --- | --- |
 | particle_type | spawns the defined particle type | ParticleType-id | **required** |
@@ -70,9 +78,7 @@ here's an example use-behavior which makes it so flowers can be duplicated with 
 > [!IMPORTANT]
 > everything you see down here is subject to change!
 
-`"blockstate_conditions"` - allows people to detect certain blockstates and fire use-behaviors
-
-`"place_properties"` - defines blockstates for the placed block
+`"blockstate_condition"` - allows people to detect certain blockstates and fire use-behaviors
 
 `"player_conditions"` - check for various player-conditions like `is_sprinting` or `is_sneaking` to fire use-behaviors
 
