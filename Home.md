@@ -21,12 +21,15 @@ Elysium is packed with several datapack-driven tools to help easily modify vanil
 
 ### Blocks
 * [Use-Behaviors](https://github.com/ThatJadenXgamer/Elysium/wiki/Use‐Behaviors)
-* Properties-Transformer
 * Sound-Transformer
+* ~~Properties-Transformer~~ _coming soon_
+***
 
 ### Items
-* Properties-Transformer
+* ~~Properties-Transformer~~ _coming soon_
+***
 
 ### Entities
-* Attribute-Transformer
-* Sound-Transformer
+* ~~Attribute-Transformer~~ _coming soon_
+* ~~Sound-Transformer~~ _coming soon_
+***
