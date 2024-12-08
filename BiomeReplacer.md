@@ -20,7 +20,7 @@ your options are either `replaceOverworldBiome` or `replaceNetherBiome`
 | --- | --- | --- |
 | biome | the replacement biome that you're trying to add | ResourceKey<Biome> |
 | canReplace | the biomes this ReplacementRegion can override | ResourceKey<Biome> |
-| rarity | a double value between 0-1. it defines how rare the ReplacementRegions are | Double |
+| rarity | a double value between `0-1`. it defines how rare the ReplacementRegions are | Double |
 | size | the size of this current ReplacementRegion | Integer |
 | registryAccess| lastly, you need to pass in a RegistryAccess | RegistryAccess |
 > [!TIP]
