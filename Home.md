@@ -15,7 +15,7 @@ this wiki will help you with various things like setting up Elysium as a depende
 Various utils and helpers that you can call in your java classes to have an easier time modding
 
 ### Biomes
-* ElysiumBiomeRegistry
+* [BiomeReplacer](https://github.com/ThatJadenXgamer/Elysium/wiki/BiomeReplacer)
 * SurfaceRulesRegistry
 
 ### Other
