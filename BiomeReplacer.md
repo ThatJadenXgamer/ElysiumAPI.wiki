@@ -36,11 +36,11 @@ that example provided above results in 50% of Soul Sand Valleys being turned int
 > [!IMPORTANT]
 > everything you see down here is subject to change!
 
-### Tag-based canReplace
+#### Tag-based canReplace
 for now only one Biome can be passed into `canReplace` but in the future tags can be defined in these too to allow replacement of multiple similar biomes
 
-### endBiomeReplacer
+#### endBiomeReplacer
 currently only the Overworld and Nether can be modified through this API, but support for The End is planned
 
-### Data-Driven
+#### Data-Driven
 BiomeReplacer is going to be made Data-Driven to allow modpack creators to use this API to swap biomes out as well
