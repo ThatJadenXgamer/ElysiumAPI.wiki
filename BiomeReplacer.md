@@ -9,7 +9,7 @@ you can use **ElysiumBiomeRegistry** class to add replacements, this class shoul
 your options are either `replaceOverworldBiome` or `replaceNetherBiome`
 
 ```java
-    @SubscribeEvent(priority = EventPriority.LOWEST)
+    @SubscribeEvent
     public void onServerAboutToStart(ServerAboutToStartEvent event) {
         RegistryAccess registryAccess = event.getServer().registryAccess();
         ElysiumBiomeRegistry.replaceNetherBiome(Biomes.BADLANDS, Biomes.SOUL_SAND_VALLEY, 0.5, 24, registryAccess);
