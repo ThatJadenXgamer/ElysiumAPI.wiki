@@ -1,5 +1,5 @@
-BiomeReplacer is a versatile tool which allows you to conditionally replace certain biomes in The Overworld and Nether with different ones
-it does so with the use of ReplacementRegions that take in values such as Size and Rarity to dynamically swap out one biome for another
+BiomeReplacer is a versatile tool which allows you to conditionally replace certain biomes in The Overworld and Nether with different ones.
+it does so with the use of ReplacementRegions that take in values such as Size and Rarity to dynamically swap out one biome for another,
 this system is fully compatible with other mods which alter MultiNoiseBiomeSource such as Terrablender and shouldn't cause any issues
 
 
