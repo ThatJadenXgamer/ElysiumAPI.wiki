@@ -13,8 +13,16 @@ this wiki will help you with various things like setting up Elysium as a depende
 
 ## Java APIs
 Various utils and helpers that you can call in your java classes to have an easier time modding
+
+### Biomes
+* ElysiumBiomeRegistry
+* SurfaceRulesRegistry
+
+### Other
 * NonEntityHierarchicalModel
 * ResourceLocationRegistryHelper
+
+***
 
 ## Data-Driven Stuff
 Elysium is packed with several datapack-driven tools to help easily modify vanilla or modded features
@@ -23,13 +31,9 @@ Elysium is packed with several datapack-driven tools to help easily modify vanil
 * [Use-Behaviors](https://github.com/ThatJadenXgamer/Elysium/wiki/Use‐Behaviors)
 * Sound-Transformer
 * ~~Properties-Transformer~~ _coming soon_
-***
-
 ### Items
 * ~~Properties-Transformer~~ _coming soon_
-***
 
 ### Entities
 * ~~Attribute-Transformer~~ _coming soon_
 * ~~Sound-Transformer~~ _coming soon_
-***
