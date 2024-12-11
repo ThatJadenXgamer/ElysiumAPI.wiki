@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/7f94fefb-e0c0-40ff-81eb-d8ed10552ae8" alt="Elysium" /></a>
+    <img src="https://github.com/user-attachments/assets/fefd47dd-df3b-469c-8dcd-0b9122d7b3d1" alt="Elysium" /></a>
 </p>
 
 
