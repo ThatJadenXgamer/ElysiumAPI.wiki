@@ -12,16 +12,17 @@ your options are either `replaceOverworldBiome` or `replaceNetherBiome`
     @SubscribeEvent
     public void onServerAboutToStart(ServerAboutToStartEvent event) {
         RegistryAccess registryAccess = event.getServer().registryAccess();
-        ElysiumBiomeRegistry.replaceNetherBiome(Biomes.BADLANDS, Biomes.SOUL_SAND_VALLEY, 0.5, 24, registryAccess);
+        ElysiumBiomeRegistry.replaceNetherBiome(Biomes.SOUL_SAND_VALLEY, Biomes.BADLANDS, 0.5, 24, new ResourceLocation(MOD_ID, "example") registryAccess);
     }
 ```
 
 | Variable | Description | Takes In |
 | --- | --- | --- |
-| biome | the replacement biome that you're trying to add | ResourceKey<Biome> |
-| canReplace | the biomes this ReplacementRegion can override | ResourceKey<Biome> |
-| rarity | a double value between `0-1`. it defines how rare the ReplacementRegions are | Double |
-| size | the size of this current ReplacementRegion | Integer |
+| canReplace | the biomes this Replacement Region can override | ResourceKey<Biome> |
+| withBiome | the replacement biome that you're trying to add | ResourceKey<Biome> |
+| rarity | a double value between `0-1`. it defines how rare the Replacement Regions are | Double |
+| size | the size of this current Replacement Region | Integer |
+| id | a unique identifier for this Biome Replacer. make sure to give each registered biome a unique id | ResourceLocation |
 | registryAccess| lastly, you need to pass in a RegistryAccess | RegistryAccess |
 > [!TIP]
 > for size `24-32` is recommended for actual biomes and `16` for sub-biomes but play around with the values until you're satisfied with the placement
