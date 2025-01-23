@@ -12,7 +12,7 @@ your options are either `replaceOverworldBiome` or `replaceNetherBiome`
     @SubscribeEvent
     public void onServerAboutToStart(ServerAboutToStartEvent event) {
         RegistryAccess registryAccess = event.getServer().registryAccess();
-        ElysiumBiomeRegistry.replaceNetherBiome(Biomes.SOUL_SAND_VALLEY, Biomes.BADLANDS, 0.5, 24, new ResourceLocation(MOD_ID, "example") registryAccess);
+        ElysiumBiomeRegistry.replaceNetherBiome(Biomes.SOUL_SAND_VALLEY, Biomes.BADLANDS, 0.5, 24, new ResourceLocation(MOD_ID, "example"), registryAccess);
     }
 ```
 
