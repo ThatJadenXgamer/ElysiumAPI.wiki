@@ -19,7 +19,7 @@ repositories {
     }
 }
 ```
-now inside of your dependencies you can implement Elysium API directly from Modrinth, this also works with [CurseMaven](cursemaven.com) if you prefer it over Modrinth Maven
+now inside of your dependencies you can implement Elysium API directly from Modrinth
 ```gradle
 dependencies {
     implementation fg.deobf("maven.modrinth:elysium-api:1.20.1-1.0.2")
