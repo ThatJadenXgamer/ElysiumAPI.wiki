@@ -8,7 +8,32 @@ Elysium is a Library Mod for Forge 1.20.1+ which contains various utilities, bui
 this wiki will help you with various things like setting up Elysium as a dependency and utilizing it's various APIs and data-driven features!
 
 ## Installation Guide
-> _Under-construction, come back later!_
+under `repositories` in your `build.gradle` add Modrinth Maven
+```gradle
+repositories {
+    maven {
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup("maven.modrinth")
+        }
+    }
+}
+```
+now inside of your dependencies you can implement Elysium API directly from Modrinth, this also works with [CurseMaven](cursemaven.com) if you prefer it over Modrinth Maven
+```gradle
+dependencies {
+    implementation fg.deobf("maven.modrinth:elysium-api:1.20.1-1.0.2")
+}
+```
+lastly include Elysium API as a dependency inside your `mods.toml` file
+```toml
+[[dependencies.${mod_id}]]
+    modId="elysium_api"
+    mandatory=true
+    versionRange="[1.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+```
 
 ## Java APIs
 Various utils and helpers that you can call in your java classes to have an easier time modding
