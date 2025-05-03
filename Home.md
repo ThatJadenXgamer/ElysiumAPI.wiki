@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation fg.deobf("maven.modrinth:elysium-api:1.20.1-1.0.2")
+    implementation fg.deobf("maven.modrinth:elysium-api:1.20.1-1.1.0")
 }
 ```
 lastly include Elysium API as a dependency inside your `mods.toml` file
