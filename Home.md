@@ -2,12 +2,18 @@
     <img src="https://github.com/user-attachments/assets/2d41999c-fc88-4c1b-962e-6125ce5859ce" alt="Elysium" /></a>
 </p>
 
-## About
-Elysium is a Library Mod for Forge 1.20.1+ which contains various utilities, built-in features and new data driven systems for both Mod-Developers and Modpack-Creators to have an easier time modifying the game
+## 📙- About -📙
+Elysium-API is a comprehensive library mod for Minecraft NeoForge 1.21.1. It provides a robust collection of utilities, built-in features, and data-driven systems designed to simplify and expand the modification capabilities for both mod developers and modpack creators.
 
-this wiki will help you with various things like setting up Elysium as a dependency and utilizing it's various APIs and data-driven features!
+Elysium's target is to make the game easier to modify by providing tools for the the more esoteric, overlooked or hardcoded parts of Minecraft; in other words, areas where vanilla behavior is often difficult or impossible to change without invasive workarounds. It solves this by introducing:
+* Various Java APIs
+* Utility Classes and Methods
+* Data-driven and Resource-driven functions
+* And quite possibly more in the future!
 
-## Installation Guide
+This wiki will act as a guide to help setup and start using Elysium in your Mods as dependency or as an additional mod to improve the capabilities of your Modpacks and Datapacks, you'll find practical examples and detailed explanations throughout.
+
+## ⚙️- Installation Guide -⚙️
 under `repositories` in your `build.gradle` add Modrinth Maven, then inside of your `dependencies` you can implement Elysium API directly from Modrinth
 ```gradle
 repositories {
@@ -32,30 +38,3 @@ lastly include Elysium API as a dependency inside your `mods.toml` file
     ordering="NONE"
     side="BOTH"
 ```
-
-## Java APIs
-Various utils and helpers that you can call in your java classes to have an easier time modding
-
-### Biomes
-* [BiomeReplacer](https://github.com/ThatJadenXgamer/Elysium/wiki/BiomeReplacer)
-* SurfaceRulesRegistry
-
-### Other
-* NonEntityHierarchicalModel
-* ResourceKeyRegistryHelper
-
-***
-
-## Data-Driven Utilities
-Elysium is packed with several datapack-driven tools to help easily modify vanilla or modded features
-
-### Blocks
-* [Use-Behaviors](https://github.com/ThatJadenXgamer/Elysium/wiki/Use‐Behaviors)
-* Sound-Transformer
-* ~~Properties-Transformer~~ _coming soon_
-### Items
-* ~~Properties-Transformer~~ _coming soon_
-
-### Entities
-* ~~Attribute-Transformer~~ _coming soon_
-* ~~Sound-Transformer~~ _coming soon_
