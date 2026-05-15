@@ -15,10 +15,17 @@ This wiki will act as a guide to help setup and start using Elysium in your Mods
 
 ## ✨- Features -✨
 So far here is a list of all the features Elysium provides
-* `Lightmap Settings` -a very powerful resourcepack-driven system to modify lightmap properties such as its color and brightness, conditionally and dynamically.
-* `Fog Settings` - another resourcepack-driven system similar to lightmap settings, but for fog properties like distance.
+* `Lightmap Settings` - a very powerful resource-driven system to modify lightmap properties such as its color and brightness, conditionally and dynamically.
+* `Fog Settings` - another resource-driven system similar to lightmap settings, but for fog properties like distance.
 * `Use Behaviors` - lets you easily add custom right-click functionality to any block with expansive triggers and post-click behaviors. it is fully data-driven.
-* `Sound Transformers` - allows you to change any block's SoundType through a datapack
+* `Sound Transformers` - Allows you to change any block's SoundType through a datapack.
+* `Structure Stamp` - A configured feature type that allows you to place structure NBT files within the worlds like features.
+* `Screenflash` - You can make any ARGB color flash on your screen for any specified duration to spice up VFX
+* `ElysiumReflection` - A built-in [Reflection](https://www.geeksforgeeks.org/java/reflection-in-java/) class meant to make add mod compatibility features easier by simply allowing you to call any external Block, Item or MobEffect class using its fully qualified name and constructor which gets resolved on runtime instead of having to add a compile-time implementation.
+* `Elysium Brewing Recipes` - An expanded brewing recipe system that not only acts as a data-driven way to add more but also lets you get modify the specifics of Inputs, Outputs and Ingredients, including component checks for even more versatility.
+* `SurfaceRules Registry` - Nothing too special, yet another run of the mill API to help modify surface rules without tampering with a dimension's noise settings.
+* `Elysium Tags` - Many new data-driven tags have been added to de-hardcode many mechanics within the vanilla codebase.
+* `RegistryAccessHelper` - Simple to use helper class to retrieve Server and Client RegistryAccess without access to a level.
 <p></p>
 
 * ~~Biome Replacer~~ - (being refactored)
