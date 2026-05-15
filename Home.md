@@ -14,7 +14,10 @@ Elysium's target is to make the game easier to modify by providing tools for the
 This wiki will act as a guide to help setup and start using Elysium in your Mods as dependency or as an additional mod to improve the capabilities of your Modpacks and Datapacks, you'll find practical examples and detailed explanations throughout.
 
 ## ⚙️- Installation Guide -⚙️
-under `repositories` in your `build.gradle` add Modrinth Maven, then inside of your `dependencies` you can implement Elysium API directly from Modrinth
+
+The instructions below are for Elysium 1.21.1-1.2.0+ and thus intended for Neoforge 1.21.1
+
+add the Modrinth maven repository to your `build.gradle`:
 ```gradle
 repositories {
     maven {
@@ -24,17 +27,18 @@ repositories {
         }
     }
 }
+```
 
+And add Elysium to the dependencies section of `build.gradle`:
+```gradle
 dependencies {
-    implementation fg.deobf("maven.modrinth:elysium-api:1.20.1-1.1.0")
+    implementation("maven.modrinth:elysium-api:${project.elysium_version}")
 }
 ```
-lastly include Elysium API as a dependency inside your `mods.toml` file
-```toml
-[[dependencies.${mod_id}]]
-    modId="elysium_api"
-    mandatory=true
-    versionRange="[1.1.0,)"
-    ordering="NONE"
-    side="BOTH"
+
+Finally, set the Elysium version you want in `gradle.properties`:
+```properties
+elysium_version=1.21.1-1.2.0-ALPHA.12
 ```
+
+You can instead add Elysium API through [CurseMaven](https://www.cursemaven.com) if you prefer it over ModrinthMaven
