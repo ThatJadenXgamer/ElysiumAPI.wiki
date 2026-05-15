@@ -15,7 +15,7 @@ This wiki will act as a guide to help setup and start using Elysium in your Mods
 
 ## ✨- Features -✨
 So far here is a list of all the features Elysium provides
-* `Lightmap Settings` -a very powerful resourcepack-driven system to modify lightmap properties such as its color and brightness conditionally and dynamically.
+* `Lightmap Settings` -a very powerful resourcepack-driven system to modify lightmap properties such as its color and brightness, conditionally and dynamically.
 * `Fog Settings` - another resourcepack-driven system similar to lightmap settings, but for fog properties like distance.
 * `Use Behaviors` - lets you easily add custom right-click functionality to any block with expansive triggers and post-click behaviors. it is fully data-driven.
 * `Sound Transformers` - allows you to change any block's SoundType through a datapack
