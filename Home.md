@@ -40,5 +40,3 @@ Finally, set the Elysium version you want in `gradle.properties`:
 ```properties
 elysium_version=1.21.1-1.2.0-ALPHA.12
 ```
-
-You can instead add Elysium API through [CurseMaven](https://www.cursemaven.com) if you prefer it over ModrinthMaven
