@@ -11,11 +11,21 @@ Elysium's target is to make the game easier to modify by providing tools for the
 * Data-driven and Resource-driven functions
 * And quite possibly more in the future!
 
-This wiki will act as a guide to help setup and start using Elysium in your Mods as dependency or as an additional mod to improve the capabilities of your Modpacks and Datapacks, you'll find practical examples and detailed explanations throughout.
+This wiki will act as a guide to help setup and start using Elysium in your Mods as dependency or as an additional tool to improve the capabilities of your Modpacks and Datapacks, you'll find practical examples and detailed explanations throughout.
+
+## ✨- Features -✨
+So far here is a list of all the features Elysium provides
+* `Lightmap Settings` -a very powerful resourcepack-driven system to modify lightmap properties dynamically.
+* `Fog Settings` - another resourcepack-driven system similar to lightmap settings, but for fog properties.
+* `Use Behaviors` - lets you easily add custom right-click functionality to any block with expansive triggers and post-click behaviors. it is fully data-driven.
+* `Sound Transformers` - allows you to change any block's SoundType through a datapack
+<p></p>
+
+* ~~Biome Replacer~~ - (being refactored)
 
 ## ⚙️- Installation Guide -⚙️
 
-The instructions below are for Elysium 1.21.1-1.2.0+ and thus intended for Neoforge 1.21.1
+The instructions below are for Elysium 1.21.1-1.2.0+ and thus intended for Neoforge 1.21.1.
 
 add the Modrinth maven repository to your `build.gradle`:
 ```gradle
