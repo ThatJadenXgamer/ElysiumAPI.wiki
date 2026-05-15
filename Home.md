@@ -23,12 +23,16 @@ So far here is a list of all the features Elysium provides
 * `Screenflash` - You can make any ARGB color flash on your screen for any specified duration to spice up VFX
 * `ElysiumReflection` - A built-in [Reflection](https://www.geeksforgeeks.org/java/reflection-in-java/) class meant to make adding mod compatibility features more easier by simply allowing you to call any external Block, Item or MobEffect classes using its fully qualified name and constructor which gets resolved on runtime instead of having to add a compile-time implementation.
 * `Elysium Brewing Recipes` - An expanded brewing recipe system that not only acts as a data-driven way to add more but also lets you modify the specifics of Inputs, Outputs and Ingredients, including component checks for even more versatility.
-* `SurfaceRules Registry` - Nothing too special, yet another run of the mill API to help modify surface rules without tampering with a dimension's noise settings.
-* `Elysium Tags` - Many new data-driven tags have been added to de-hardcode quite a few mechanics within the vanilla codebase.
-* `RegistryAccessHelper` - Simple to use helper class to retrieve Server and Client RegistryAccess without access to a level.
+
 <p></p>
 
 * ~~Biome Replacer~~ - (being refactored)
+
+#### Minor Feaures
+
+* `SurfaceRules Registry` - Nothing too special, yet another run of the mill API to help modify surface rules without tampering with a dimension's noise settings.
+* `Elysium Tags` - Many new data-driven tags have been added to de-hardcode quite a few mechanics within the vanilla codebase.
+* `RegistryAccessHelper` - Simple to use helper class to retrieve Server and Client RegistryAccess without access to a level.
 
 ## ⚙️- Installation Guide -⚙️
 
