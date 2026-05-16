@@ -16,3 +16,11 @@ Each setting consists of the following components:
   * `dimension` - only if the dimension that the client player is currently occupying matches.
   * `not_biome` - NOT-gate counterpart of `biome`.
   * `not_dimension` - NOT-gate counterpart of `dimension`.
+* `biomes` - A singleton or a list of Biome IDs to match (only relevant for `biome` and `not_biome` types).
+* `dimensions` - A singleton or a list of Dimension IDs to match (only relevant for `dimension` and `not_dimension` types).
+* `sky_light_color` - An #RRGGBB hex color that multiplies the sky light channel.
+* `block_light_color` - An #RRGGBB hex color that multiplies the block light channel.
+* `ambient_brightness_multiplier` - A float that scales the ambient brightness (default: `1.0`).
+* `event_flags` - A set of namespaced flags that **must** all be enabled for this setting to apply.
+* `priority` - An integer value, higher priority settings are evaluated first (default: `0`).
+* `fade_multiplier` - Controls how fast the lightmap fades to this setting (default: `1.0`).
