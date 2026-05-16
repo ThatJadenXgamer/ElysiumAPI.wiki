@@ -230,11 +230,12 @@ More setting types are planned to be implemented in the future such as:
 * `status` - checks for the status effect inflicted on the client player, with its very own `mob_effects` list to define all the effects that can trigger it.
 
 ### Event Flag Load Types
-Right now the `event_flags` list requires all of the provided flags to be active in order to be matched. But this may be undesirable for certain people who'd rather want any of the provided flags to be active or even inverse it so the lightmap is disabled when a flag is active. That's what this is for
-`all` - loads if all the provided event flag are true
-`any` - loads if any of the provided event flag are true
-`not` - loads if all the provided event flag are false
-`xor` - exclusive or, loads when only one event flag is true
+Right now the `event_flags` list requires all of the provided flags to be active in order to be matched. But this may be undesirable for certain people who'd rather want any of the provided flags to be active or even inverse it so the lightmap is disabled when a flag is active. That's what this is for:
+* `event_flag_load_type` - specify how you want event flag conditions to be handled (default: `all`).
+  * `all` - loads if all the provided event flag are true
+  * `any` - loads if any of the provided event flag are true
+  * `not` - loads if all the provided event flag are false
+  * `xor` - exclusive or, loads when only one event flag is true
 
 ### Lightmap Texture Override
 This feature is still a hypothetical and as such it might not make it, but the idea is to allow you to change out the lightmap texture itself for a custom conditionally loaded one. Not too dissimilar to how you'd do it with Optifine;
