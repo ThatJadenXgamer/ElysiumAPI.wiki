@@ -95,7 +95,7 @@ Then you'd just provide the custom event as usual and it'll start conditionally 
     "mymod:inferno",
   ],
 ```
-you can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod this way!
+You can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod this way!
 
 # Examples
 As you can see you have quite a few options to mess around with already, but to really help showcase the potential of Lightmap Settings. We've provided many example JSONs with practical use-cases and explanations attached to them as a means to learn and get an idea on what you can do with these:
@@ -111,6 +111,7 @@ As you can see you have quite a few options to mess around with already, but to 
   "sky_light_color": "#FFFF00",
   "ambient_brightness_multiplier": 1.0,
 
+  "event_flags": [],
   "priority": 1,
   "fade_multiplier": 1.0
 }
@@ -135,3 +136,41 @@ As you can see you have quite a few options to mess around with already, but to 
 }
 ```
 > This lightmap setting makes the end sky and block light into a dull-purple with a decreased ambient light to prevent the dimension from looking as bright as it usually does. It also has a lowered priority meaning any other lightmap setting added by other mods with similar conditions naturally take precedent over it.
+
+**During a rainy new-moon**
+```json
+{
+  "type": "global",
+  "sky_light_color": "#B2FFEF",
+  "block_light_color": "#B2FFEF",
+  "ambient_brightness_multiplier": 5.0,
+
+  "event_flags": [
+    "elysium_api:rain",
+    "elysium_api:new_moon"
+  ],
+  "priority": 0,
+  "fade_multiplier": 1.0
+}
+```
+> Makes the sky and block light a faint cyan with an increased ambient brightness when it is raining during a new moon night
+
+**End-Flashes**
+```json
+{
+  "type": "dimension",
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+
+  "sky_light_color": "#FF00FF",
+  "ambient_brightness_multiplier": 1.5,
+
+  "event_flags": [
+    "custommod:end_flash"
+  ],
+  "priority": 10,
+  "fade_multiplier": 3.0
+}
+```
+> This lightmap setting backports the end flashes from 1.21.9 using a custom mod provided `custommod:end_flash` event flag; it makes the sky a vibrant magenta with an increased ambient brightness just like from the newer versions. it even has increased priority and fade multiplier to make it take increased priority over other mods and to make it appear more instantly.
