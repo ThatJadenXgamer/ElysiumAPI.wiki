@@ -41,6 +41,63 @@ JSON Skeleton of a Lightmap Setting:
 }
 ```
 
+# Event Flags
+Event flags are a dynamic way to enable or disable certain lightmap settings in case the type-based conditions aren't enough for your needs and you want something more specific. They are essentially named `booleans` (resource locations) that your mod or other systems can toggle at runtime using Java.
+
+### How They Work
+A setting can list multiple flags in its `event_flags` array. For that setting to be eligible, all listed flags must be currently enabled.
+For example this provided JSON requires it to be raining during a new moon for its condition to match and be used:
+```json
+  "event_flags": [
+    "elysium_api:rain",
+    "elysium_api:new_moon"
+  ],
+```
+
+### Default Event Flag Conditions
+Elysium API comes with a set of **built‑in event flags** that update automatically based on the game state. You can use these immediately in your lightmap settings with no extra code required. All built‑in flags are in the `elysium_api` namespace.
+
+| Flag | Behavior |
+|------|----------|
+| `elysium_api:wither_nearby` | Enabled when the player is near The Wither boss. |
+| `elysium_api:ender_dragon_nearby` | Enabled when the player is near The Ender Dragon. |
+| `elysium_api:rain` | Enabled while it is raining. |
+| `elysium_api:thunder` | Enabled during a thunderstorm. |
+| `elysium_api:underwater` | Enabled when the player's eyes are submerged in water. |
+| `elysium_api:underlava` | Enabled when the player's eyes are submerged in lava. |
+| `elysium_api:lightning_strike` | Enabled for a short duration when a lightning bolt strikes nearby. |
+| `elysium_api:access_to_skylight` | Enabled if the player has a direct line of sight to the sky (no blocks overhead). |
+| `elysium_api:full_moon` | Enabled during a full moon. |
+| `elysium_api:waning_gibbous` | Enabled during a waning gibbous moon. |
+| `elysium_api:third_quarter` | Enabled during a third quarter moon. |
+| `elysium_api:waning_crescent` | Enabled during a waning crescent moon. |
+| `elysium_api:new_moon` | Enabled during a new moon. |
+| `elysium_api:waxing_crescent` | Enabled during a waxing crescent moon. |
+| `elysium_api:first_quarter` | Enabled during a first quarter moon. |
+| `elysium_api:waxing_gibbous` | Enabled during a waxing gibbous moon. |
+
+These flags can give you additional control over how your lightmaps are loaded but If you need custom flags beyond the provided defaults, you can always define your own and toggle them manually using the Java API, see [Java API](#java-api) section).
+
+### Java API
+Applying your own custom Event Flags is very easy, just call `LightmapSettingsManager` class and use the `enableEventFlag` or `disableEventFlag` methods with your own namespaced flag provided with a `ResourceLocation`:
+
+```java
+// Enables a flag
+LightmapSettingsManager.enableEventFlag(ResourceLocation.parse("mymod", "inferno"));
+
+// Disables a flag
+LightmapSettingsManager.disableEventFlag(ResourceLocation.parse("mymod", "inferno"));
+```
+
+Then you'd just provide the custom event as usual and it'll start conditionally loading based on your provided toggle behavior
+```json
+  "event_flags": [
+    "mymod:inferno",
+  ],
+```
+
+As you can see, you can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod!
+
 # Examples
 As you can see you have quite a few options to mess around with already, but to really help showcase the potential of Lightmap Settings. We've provided many example JSONs with practical use-cases and explanations attached to them as a means to learn and get an idea on what you can do with these:
 
