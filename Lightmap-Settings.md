@@ -95,8 +95,7 @@ Then you'd just provide the custom event as usual and it'll start conditionally 
     "mymod:inferno",
   ],
 ```
-
-As you can see, you can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod!
+you can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod this way!
 
 # Examples
 As you can see you have quite a few options to mess around with already, but to really help showcase the potential of Lightmap Settings. We've provided many example JSONs with practical use-cases and explanations attached to them as a means to learn and get an idea on what you can do with these:
