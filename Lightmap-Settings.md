@@ -13,7 +13,7 @@ We've also provided various conditional loading options that let you apply light
 # Lightmap Settings Overview
 A **Lightmap Setting** is a `.json` file that goes into `assets/<namespace>/elysium_api/lightmap_settings` these JSON-defined configurations tell the game what skylight color, block light color, and ambient brightness to use under specific conditions. Each setting can optionally be restricted to certain biomes, dimensions, or event flags.
 
-Each setting consists of the following components:
+These JSONs consist of the following components:
 
 * `type` - How the setting gets matched for loading, it can take any of the following types:
   * `global` - constantly loaded assuming event flags allow it.
