@@ -217,3 +217,35 @@ As you can see you have quite a few options to mess around with already, but to 
 }
 ```
 > Let's be honest, not everyone likes colored ambient light and in such cases you can very easily add a lightmap setting with custom event such as `"netherexp:disable_jne_lightmaps"` that only activates if a certain config value is disabled. This would turn off all the other lightmaps in the nether because of its high priority and how it's setting sky and block light to white and resetting the ambient multiplier to `1.0`.
+
+# Future Plans
+> [!WARNING]
+> These planned features are all subject to change and NONE of the features listed below have been implemented yet.
+
+### Expanded Setting Types
+More setting types are planned to be implemented in the future such as:
+* `height` - checks the client player's current y level and options to set:
+  * `min` - minimum height to toggle on the condition
+  * `max` - maximum height to keep the condition toggled on
+* `status` - checks for the status effect inflicted on the client player, with its very own `mob_effects` list to define all the effects that can trigger it.
+
+### Event Flag Load Types
+Right now the `event_flags` list requires all of the provided flags to be active in order to be matched. But this may be undesirable for certain people who'd rather want any of the provided flags to be active or even inverse it so the lightmap is disabled when a flag is active. That's what this is for
+`all` - loads if all the provided event flag are true
+`any` - loads if any of the provided event flag are true
+`not` - loads if all the provided event flag are false
+`xor` - exclusive or, loads when only one event flag is true
+
+### Lightmap Texture Override
+This feature is still a hypothetical and as such it might not make it, but the idea is to allow you to change out the lightmap texture itself for a custom conditionally loaded one. Not too dissimilar to how you'd do it with Optifine;
+
+<img src="https://github.com/user-attachments/assets/590c1d7d-f16c-4f1e-ad42-3a78233f32d1" />
+
+> Optifine lightmap texture for reference
+
+This way you'd have more control over the indevidual colors on a lightmap texture and more easily allow you to even modify daynight cycle colors and night-vision colors. The lightmap texture would be chosen with this optional override component within the JSON:
+```json
+  "lightmap_texture_override": "your_mod:desert_override",
+```
+the texture would be supplied from `assets/<namespace>/textures/lightmap_settings`
+
