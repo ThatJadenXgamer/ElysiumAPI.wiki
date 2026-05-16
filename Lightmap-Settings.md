@@ -5,8 +5,11 @@ Elysium offers a solution by doing all the hard technical work for you! And you 
 
 We've also provided various conditional loading options that let you apply lightmap settings only when specific conditions are met. This means you're not stuck with a single, global lightmap for every situation. Instead, you can define settings that activate only in certain biomes, dimensions, or even during dynamic in‑game events like boss fights or weather changes.
 
+> [!NOTE]
+> Lightmap Settings are loaded only on the client-side and thus have no effect on the actual light level of a block nor does it influence mod spawning.
+
 # Lightmap Settings Overview
-A **Lightmap Setting** is a JSON-defined configuration that tells the game what skylight color, block light color, and ambient brightness to use under specific conditions. Each setting can optionally be restricted to certain biomes, dimensions, or event flags.
+A **Lightmap Setting** is a `.json` file that goes into `assets/<namespace>/elysium_api/lightmap_settings` these JSON-defined configurations tell the game what skylight color, block light color, and ambient brightness to use under specific conditions. Each setting can optionally be restricted to certain biomes, dimensions, or event flags.
 
 Each setting consists of the following components:
 
@@ -24,3 +27,55 @@ Each setting consists of the following components:
 * `event_flags` - A set of namespaced flags that **must** all be enabled for this setting to apply.
 * `priority` - An integer value, higher priority settings are evaluated first (default: `0`).
 * `fade_multiplier` - Controls how fast the lightmap fades to this setting (default: `1.0`).
+
+JSON Skeleton of a Lightmap Setting:
+```json
+{
+  "type": "?",
+  "sky_light_color": "#FFFFFF",
+  "block_light_color": "#FFFFFF",
+  "ambient_brightness_multiplier": 1.0,
+  "event_flags": [],
+  "priority": 0,
+  "fade_multiplier": 1.0
+}
+```
+
+# Examples
+As you can see you have quite a few options to mess around with already, but to really help showcase the potential of Lightmap Settings. We've provided many example JSONs with practical use-cases and explanations attached to them as a means to learn and get an idea on what you can do with these:
+
+**Biome-based Skylight Color Example**
+```json
+{
+  "type": "biome",
+  "biomes": [
+    "minecraft:desert"
+  ],
+
+  "sky_light_color": "#FFFF00",
+  "ambient_brightness_multiplier": 1.0,
+
+  "priority": 1,
+  "fade_multiplier": 1.0
+}
+```
+> A very simple lightmap setting that makes the sky light yellow while keeping the block light unchanged. It also has a slightly increased priority meaning unless specified otherwise, this lightmap setting will take precedent over settings provided by other resource packs or mods.
+
+**Dimension-based Sky, Block and Ambient Light Modification based on Event Flag**
+```json
+{
+  "type": "dimension",
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+
+  "sky_light_color": "#E182FF",
+  "block_light_color": "#E182FF",
+  "ambient_brightness_multiplier": -2.5,
+
+  "event_flags": [],
+  "priority": -1,
+  "fade_multiplier": 1.0
+}
+```
+> This lightmap setting makes the end sky and block light into a dull-purple with a decreased ambient light to prevent the dimension from looking as bright as it usually does. It also has a lowered priority meaning any other lightmap setting added by other mods with similar conditions naturally take precedent over it.
