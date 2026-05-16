@@ -26,7 +26,7 @@ These JSONs consist of the following components:
 * `sky_light_color` - An #RRGGBB hex color that multiplies the sky light channel.
 * `block_light_color` - An #RRGGBB hex color that multiplies the block light channel.
 * `ambient_brightness_multiplier` - A float that scales the ambient brightness (default: `1.0`).
-* `event_flags` - A set of namespaced flags that **must** all be enabled for this setting to apply.
+* `event_flags` - A set of namespaced flags that **must** all be enabled for this setting to apply. See [Event Flags](#event-flags).
 * `priority` - An integer value, higher priority settings are evaluated first (default: `0`).
 * `fade_multiplier` - Controls how fast the lightmap fades to this setting (default: `1.0`).
 
