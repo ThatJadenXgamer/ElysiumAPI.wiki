@@ -78,7 +78,7 @@ Elysium API comes with a set of **built‑in event flags** that update automatic
 | `elysium_api:first_quarter` | Enabled during a first quarter moon. |
 | `elysium_api:waxing_gibbous` | Enabled during a waxing gibbous moon. |
 
-These flags can give you additional control over how your lightmaps are loaded but If you need custom flags beyond the provided defaults, you can always define your own and toggle them manually using the Java API, see [Java API](#java-api) section).
+These flags can give you additional control over how your lightmaps are loaded but If you need custom flags beyond the provided defaults, you can always define your own and toggle them manually using the [Java API](#java-api).
 
 ### Java API
 Applying your own custom Event Flags is very easy, just call `LightmapSettingsManager` class and use the `enableEventFlag` or `disableEventFlag` methods with your own namespaced flag provided with a `ResourceLocation`:
