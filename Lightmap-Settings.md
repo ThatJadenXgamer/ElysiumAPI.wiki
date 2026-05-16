@@ -11,7 +11,7 @@ A **Lightmap Setting** is a JSON-defined configuration that tells the game what 
 Each setting consists of the following components:
 
 * `type` - How the setting gets matched for loading, it can take any of the following types:
-  * `global` - loads constantly assuming event flags allow it.
+  * `global` - constantly loaded assuming event flags allow it.
   * `biome` - only if the biome that the client player is currently occupying matches
   * `dimension` - only if the dimension that the client player is currently occupying matches
   * `not_biome` - NOT gate counterpart of `biome`
