@@ -173,4 +173,45 @@ As you can see you have quite a few options to mess around with already, but to 
   "fade_multiplier": 3.0
 }
 ```
-> This lightmap setting backports the end flashes from 1.21.9 using a custom mod provided `custommod:end_flash` event flag; it makes the sky a vibrant magenta with an increased ambient brightness just like from the newer versions. it even has increased priority and fade multiplier to make it take increased priority over other mods and to make it appear more instantly.
+> This lightmap setting backports the end flashes from 1.21.9 using a custom mod provided `"custommod:end_flash"` event flag; it makes the sky a vibrant magenta with an increased ambient brightness just like from the newer versions. it even has increased priority and fade multiplier to make it take increased priority over other mods and to make it appear more instantly.
+
+**Blacken all sky and block light during a custom blackout event in every other dimension
+```json
+{
+  "type": "not_dimension",
+  "dimensions": [
+    "thebetweenlands:the_betweenlands"
+  ],
+
+  "sky_light_color": "#000000",
+  "block_light_color": "#000000",
+  "ambient_brightness_multiplier": -4.0,
+
+  "event_flags": [
+    "netherexp:blackout"
+  ],
+  "priority": 3,
+  "fade_multiplier": 2.5
+}
+```
+> This lightmap setting blacks out all sky and block light during a custom `"netherexp:blackout"` event in every dimension that is not the Betweenlands, showing you an example of how you can add checks to even modded dimensions and biomes even if they aren't loaded during runtime.
+
+**Config-based disabling of Lightmaps**
+```json
+{
+  "type": "dimension",
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+
+  "sky_light_color": "#FFFFFF",
+  "block_light_color": "#FFFFFF",
+  "ambient_brightness_multiplier": 1.0,
+
+  "event_flags": [
+    "netherexp:disable_jne_lightmaps"
+  ],
+  "priority": 100
+}
+```
+> Let's be honest, not everyone likes colored ambient light and in such cases you can very easily add a lightmap setting with custom event such as `"netherexp:disable_jne_lightmaps"` that only activates if a certain config value is disabled. This would turn off all the other lightmaps in the nether because of its high priority and how it's setting sky and block light to white and resetting the ambient multiplier to `1.0`.
