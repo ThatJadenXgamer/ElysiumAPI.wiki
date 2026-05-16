@@ -81,7 +81,7 @@ Elysium API comes with a set of **built‑in event flags** that update automatic
 These flags can give you additional control over how your lightmaps are loaded but If you need custom flags beyond the provided defaults, you can always define your own and toggle them manually using the [Java API](#java-api).
 
 ### Java API
-Applying your own custom Event Flags is very easy, just call `LightmapSettingsManager` class and use the `enableEventFlag` or `disableEventFlag` methods with your own namespaced flag provided with a `ResourceLocation`:
+Applying your own custom Event Flags is very easy, just call the `LightmapSettingsManager` class and use the `enableEventFlag` or `disableEventFlag` methods with your own namespaced flag provided with a `ResourceLocation`:
 
 ```java
 // Enables a flag
