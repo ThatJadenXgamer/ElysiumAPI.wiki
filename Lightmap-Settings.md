@@ -238,7 +238,7 @@ Right now the `event_flags` list requires all of the provided flags to be active
   * `xor` - exclusive or, loads when only one event flag is true
 
 ### Lightmap Texture Override
-This feature is still a hypothetical and as such it might not make it, but the idea is to allow you to change out the lightmap texture itself for a custom conditionally loaded one. Not too dissimilar to how you'd do it with Optifine;
+This feature is still a hypothetical and as such it might not make it, but the idea is to allow you to change out the lightmap texture itself for a custom conditionally loaded one. Not too dissimilar to how you'd do it with Optifine.
 
 <img src="https://github.com/user-attachments/assets/590c1d7d-f16c-4f1e-ad42-3a78233f32d1" />
 
