@@ -177,7 +177,7 @@ As you can see you have quite a few options to mess around with already, but to 
 ```
 > This lightmap setting backports the end flashes from 1.21.9 using a custom mod provided `"custommod:end_flash"` event flag; it makes the sky a vibrant magenta with an increased ambient brightness just like from the newer versions. it even has increased priority and fade multiplier to make it take increased priority over other mods and to make it appear more instantly.
 
-**Blacken all sky and block light during a custom blackout event in every other dimension
+**Blacken all sky and block light during a custom blackout event in every other dimension**
 ```json
 {
   "type": "not_dimension",
