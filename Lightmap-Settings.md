@@ -1,4 +1,4 @@
-# 📙 - Introduction - 📙
+# 📙- Introduction -📙
 <img alt="lightmap settings showcase" src="https://github.com/user-attachments/assets/632b4354-c8d8-4f21-b3f3-e4d53018f62e" />
 
 A lightmap (or known internally as LightTexture) is a texture generated at runtime that Minecraft uses to determine the color and brightness of nearly every object in the world, based on block light and sky light. Unfortunately, if you’ve ever tried to modify these lightmaps, you’ve probably noticed that Mojang’s implementation is... difficult to work with. It’s one of the more stubborn hardcoded features to change, especially if you’re inexperienced with Mixins. Modifying it can easily lead to unintended incompatibilities with other mods that also want to alter lightmaps. And to make matters worse, lightmaps are shared with GUI rendering, which causes screens to become tinted too. Very nasty stuff!
@@ -10,7 +10,7 @@ We've also provided various conditional loading options that let you apply light
 > [!NOTE]
 > Lightmap Settings are loaded only on the client-side and thus have no effect on the actual light level of a block nor does it influence mod spawning.
 
-# Lightmap Settings Overview
+# 🔎- Overview -🔎
 A **Lightmap Setting** is a `.json` file that goes into `assets/<namespace>/elysium_api/lightmap_settings` these JSON-defined configurations tell the game what skylight color, block light color, and ambient brightness to use under specific conditions. Each setting can optionally be restricted to certain biomes, dimensions, or event flags.
 
 These JSONs consist of the following components:
@@ -43,7 +43,7 @@ JSON Skeleton of a Lightmap Setting:
 }
 ```
 
-# Event Flags
+# 🏁- Event Flags -🏁
 Event flags are a dynamic way to enable or disable certain lightmap settings in case the type-based conditions aren't enough for your needs and you want something more specific. They are essentially named `booleans` (resource locations) that your mod or other systems can toggle at runtime using Java.
 
 ### How They Work
@@ -99,7 +99,7 @@ Then you'd just provide the custom event as usual and it'll start conditionally 
 ```
 You can get very handsy with it and can toggle lightmaps based on practically any custom behavior within your mod this way!
 
-# Examples
+# 💡- Examples -💡
 As you can see you have quite a few options to mess around with already, but to really help showcase the potential of Lightmap Settings. We've provided many example JSONs with practical use-cases and explanations attached to them as a means to learn and get an idea on what you can do with these:
 
 **Biome-based Skylight Color Example**
@@ -218,7 +218,7 @@ As you can see you have quite a few options to mess around with already, but to 
 ```
 > Let's be honest, not everyone likes colored ambient light and in such cases you can very easily add a lightmap setting with custom event such as `"netherexp:disable_jne_lightmaps"` that only activates if a certain config value is disabled. This would turn off all the other lightmaps in the nether because of its high priority and how it's setting sky and block light to white and resetting the ambient multiplier to `1.0`.
 
-# Future Plans
+# ✅- Future Plans -✅
 > [!WARNING]
 > These planned features are all subject to change and NONE of the features listed below have been implemented yet.
 
