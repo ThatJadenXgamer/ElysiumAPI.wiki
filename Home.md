@@ -23,6 +23,7 @@ So far here is a list of all the features Elysium provides
 * `Screenflash` - You can make any ARGB color flash on your screen for any specified duration to spice up VFX
 * `ElysiumReflection` - A built-in [Reflection](https://www.geeksforgeeks.org/java/reflection-in-java/) class meant to make adding mod compatibility features more easier by simply allowing you to call any external Block, Item or MobEffect classes using its fully qualified name and constructor which gets resolved on runtime instead of having to add a compile-time implementation.
 * `Elysium Brewing Recipes` - An expanded brewing recipe system that not only acts as a data-driven way to add more but also lets you modify the specifics of Inputs, Outputs and Ingredients, including component checks for even more versatility.
+* `MosaicBiomeSource` - A Voronoi Cell based alternative to MultiNoise with a data-driven weighted list approach to spawning biomes that is more catered to dimensions that don't need traditional climate awareness, similar to the The Nether. As in-return Mosaic provides ease of access with mod compatibility and guarantees consistently sized biomes regardless of how many entries are in any given climate point. 
 
 <p></p>
 
