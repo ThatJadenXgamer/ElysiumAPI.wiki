@@ -1,4 +1,4 @@
-# Introduction
+# 📙 - Introduction - 📙
 <img alt="lightmap settings showcase" src="https://github.com/user-attachments/assets/632b4354-c8d8-4f21-b3f3-e4d53018f62e" />
 
 A lightmap (or known internally as LightTexture) is a texture generated at runtime that Minecraft uses to determine the color and brightness of nearly every object in the world, based on block light and sky light. Unfortunately, if you’ve ever tried to modify these lightmaps, you’ve probably noticed that Mojang’s implementation is... difficult to work with. It’s one of the more stubborn hardcoded features to change, especially if you’re inexperienced with Mixins. Modifying it can easily lead to unintended incompatibilities with other mods that also want to alter lightmaps. And to make matters worse, lightmaps are shared with GUI rendering, which causes screens to become tinted too. Very nasty stuff!
@@ -25,7 +25,7 @@ These JSONs consist of the following components:
 * `dimensions` - A singleton or a list of Dimension IDs to match (only relevant for `dimension` and `not_dimension` types).
 * `sky_light_color` - An #RRGGBB hex color that multiplies the sky light channel.
 * `block_light_color` - An #RRGGBB hex color that multiplies the block light channel.
-* `ambient_brightness_multiplier` - A float that scales the ambient brightness (default: `1.0`).
+* `ambient_brightness=` - A float that adds to the dimension's base ambient brightness (default: `0.0`).
 * `event_flags` - A set of namespaced flags that **must** all be enabled for this setting to apply. See [Event Flags](#event-flags).
 * `priority` - An integer value, higher priority settings are evaluated first (default: `0`).
 * `fade_multiplier` - Controls how fast the lightmap fades to this setting (default: `1.0`).
@@ -36,7 +36,7 @@ JSON Skeleton of a Lightmap Setting:
   "type": "?",
   "sky_light_color": "#FFFFFF",
   "block_light_color": "#FFFFFF",
-  "ambient_brightness_multiplier": 1.0,
+  "ambient_brightness": 0.0,
   "event_flags": [],
   "priority": 0,
   "fade_multiplier": 1.0
@@ -111,7 +111,7 @@ As you can see you have quite a few options to mess around with already, but to 
   ],
 
   "sky_light_color": "#FFFF00",
-  "ambient_brightness_multiplier": 1.0,
+  "ambient_brightness": 0.0,
 
   "event_flags": [],
   "priority": 1,
@@ -130,7 +130,7 @@ As you can see you have quite a few options to mess around with already, but to 
 
   "sky_light_color": "#E182FF",
   "block_light_color": "#E182FF",
-  "ambient_brightness_multiplier": -2.5,
+  "ambient_brightness": 0.2,
 
   "event_flags": [],
   "priority": -1,
@@ -145,7 +145,7 @@ As you can see you have quite a few options to mess around with already, but to 
   "type": "global",
   "sky_light_color": "#B2FFEF",
   "block_light_color": "#B2FFEF",
-  "ambient_brightness_multiplier": 5.0,
+  "ambient_brightness": 2.6,
 
   "event_flags": [
     "elysium_api:rain",
@@ -166,7 +166,7 @@ As you can see you have quite a few options to mess around with already, but to 
   ],
 
   "sky_light_color": "#FF00FF",
-  "ambient_brightness_multiplier": 1.5,
+  "ambient_brightness": 1.5,
 
   "event_flags": [
     "custommod:end_flash"
@@ -187,7 +187,7 @@ As you can see you have quite a few options to mess around with already, but to 
 
   "sky_light_color": "#000000",
   "block_light_color": "#000000",
-  "ambient_brightness_multiplier": -4.0,
+  "ambient_brightness": -4.0,
 
   "event_flags": [
     "netherexp:blackout"
@@ -208,7 +208,7 @@ As you can see you have quite a few options to mess around with already, but to 
 
   "sky_light_color": "#FFFFFF",
   "block_light_color": "#FFFFFF",
-  "ambient_brightness_multiplier": 1.0,
+  "ambient_brightness": 0.0,
 
   "event_flags": [
     "netherexp:disable_jne_lightmaps"
