@@ -232,9 +232,9 @@ More setting types are planned to be implemented in the future such as:
 ### Event Flag Load Types
 Right now the `event_flags` list requires all of the provided flags to be active in order to be matched. But this may be undesirable for certain people who'd rather want any of the provided flags to be active or even inverse it so the lightmap is disabled when a flag is active. That's what this is for:
 * `event_flag_load_type` - specify how you want event flag conditions to be handled (default: `all`). It can be any of the following types:
-  * `all` - loads if all the provided event flag are true
-  * `any` - loads if any of the provided event flag are true
-  * `not` - loads if all the provided event flag are false
+  * `all` - loads if all the provided event flags are true
+  * `any` - loads if any of the provided event flags are true
+  * `not` - loads if all the provided event flags are false
   * `xor` - exclusive or, loads when only one event flag is true
 
 ### Lightmap Texture Override
