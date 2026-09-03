@@ -60,5 +60,5 @@ dependencies {
 
 Finally, set the Elysium version you want in `gradle.properties`:
 ```properties
-elysium_version=1.21.1-1.2.0-ALPHA.19
+elysium_version=1.21.1-2.0.1
 ```
